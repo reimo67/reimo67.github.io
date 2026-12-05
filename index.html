@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How a domain finds a website</title>
+  <style>
+    body { margin: 0; background: #f5f4ec; color: #173d36; font: 1.1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 46rem; margin: auto; padding: 8vh 6vw; }
+    h1 { font: bold clamp(2.5rem, 8vw, 5rem)/1 Georgia, serif; margin: .4em 0; }
+    h2 { margin-top: 2em; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: .8rem 1.2rem; border-top: 2px solid; padding-top: 1rem; }
+    dt { font-weight: bold; } dd { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>How a domain finds a website</h1>
+    <p>When you enter a web address, your browser needs an IP address to contact the host. DNS supplies that address. With HTTPS, the browser checks the certificate for the domain and sets up an encrypted connection before requesting the page.</p>
+    <h2>Six DNS records</h2>
+    <dl>
+      <dt>A</dt><dd>Maps a name to an IPv4 address.</dd>
+      <dt>AAAA</dt><dd>Maps a name to an IPv6 address.</dd>
+      <dt>CNAME</dt><dd>Points an alias to another domain name.</dd>
+      <dt>MX</dt><dd>Names the servers that receive email for a domain.</dd>
+      <dt>TXT</dt><dd>Publishes text. A service can ask you to add a specific value to verify that you control the domain.</dd>
+      <dt>NS</dt><dd>Identifies the authoritative name servers for a DNS zone.</dd>
+    </dl>
+  </main>
+</body>
+</html>
