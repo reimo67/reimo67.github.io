@@ -1,0 +1,48 @@
+/* Output Club customizations for Editorial */
+:root { --ink:#192b22; --paper:#f6f2e7; --green:#264e3e; --lime:#d8f478; }
+body.club { background:var(--paper); color:var(--ink); font:17px/1.6 system-ui,sans-serif; }
+.club h1,.club h2,.club h3,.club legend,.club #header .logo { color:var(--ink); font-family:Georgia,serif; }
+.club h1 { font-size:clamp(3rem,6.6vw,6.8rem); line-height:.99; letter-spacing:-.055em; margin:0 0 .3em; }
+.club h1 em { color:#427145; font-weight:normal; }
+.club #main>.inner { max-width:76rem; margin:auto; padding:0 clamp(1.1rem,5vw,4rem); }
+.club #header { border-bottom:2px solid var(--ink); padding:1.6rem 0 1rem; align-items:center; justify-content:space-between; }
+.club #header .logo { font-size:1.6rem; }
+.club nav { display:flex; gap:1.4rem; }
+.club a { color:var(--green); }
+.club nav a { border:0; font-size:.95rem; }
+.club nav [aria-current] { text-decoration:underline; text-underline-offset:.35em; }
+.club :focus-visible { outline:3px solid #6d5700; outline-offset:4px; }
+.club #banner,.practice { display:grid; grid-template-columns:1.05fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:center; }
+.club #banner { padding:clamp(3rem,7vw,7rem) 0; }
+.club #banner .content { width:auto; }
+.eyebrow,.terminal figcaption,.terminal .file,.out small { font:700 .78rem/1.4 monospace; letter-spacing:.11em; text-transform:uppercase; }
+.eyebrow { margin-bottom:1.25rem; }
+.lead { max-width:43rem; font-size:1.1rem; line-height:1.6; margin-bottom:1.5rem; }
+.club .button { border-radius:4px; font:700 .91rem/1.2 system-ui,sans-serif; letter-spacing:0; text-transform:none; height:auto; padding:.9rem 1.2rem; }
+.club .button.primary { background:var(--green); color:white!important; box-shadow:none; }
+.club .button.primary:hover { background:#17382b; }
+.club .button:not(.primary) { box-shadow:inset 0 0 0 1px var(--green); color:var(--green)!important; }
+.club .terminal { margin:0; background:#18382c; color:#f8f2de; border-radius:8px; overflow:hidden; box-shadow:6px 6px 0 #cbd6b8; }
+.terminal figcaption,.terminal .file { margin:0; padding:1rem 1.3rem; color:#d5e0d5; border-bottom:1px solid #426052; }
+.club .terminal pre { padding:clamp(1.25rem,3vw,2.4rem); font:clamp(.95rem,1.8vw,1.45rem)/1.8 Consolas,monospace; margin:0; white-space:pre-wrap; }
+.club .terminal code { background:none; border:0; padding:0; color:inherit; font:inherit; }
+.terminal code span,.terminal code i { color:#a0d8c8; font-style:normal; }
+.terminal code b { color:var(--lime); font-weight:normal; }
+.out { background:#dcef9a; color:#1e402e; padding:1.2rem 1.4rem 1.5rem; }
+.out small,.out samp { display:block; } .out samp { font:1.5rem/1.6 monospace; }
+.cursor { display:inline-block; width:.5em; height:.85em; margin-left:.15em; background:currentColor; animation:blink 1s steps(2) 3; }
+@keyframes blink { 50% {opacity:0;} }
+.guide,.lesson { padding:3rem 0; } .guide { border-top:1px solid #b5c3b4; }
+.club .major h2 { border-color:#819e58; } .club .features { margin:0; gap:2rem; }
+.club .features article { margin:0; width:auto; flex:1 1 14rem; }
+.club .features p { margin:0; } .club .features code { font-size:.92em; }
+.club .lesson header { margin-bottom:2rem; } .practice { align-items:start; }
+.club fieldset { border:0; padding:0; margin:0 0 1rem; }
+.club legend { font-weight:bold; font-size:1.45rem; margin-bottom:.65rem; }
+.club #options label { display:flex; align-items:center; gap:.7rem; border:1px solid #aeb9a7; padding:.55rem .85rem; margin:.4rem 0; border-radius:3px; cursor:pointer; font:1rem/1.5 monospace; }
+.club #options input { appearance:auto; opacity:1; position:static; margin:0; width:1rem; height:1rem; accent-color:var(--green); }
+.club #quiz { margin:0; } #feedback { margin:.8rem 0; } .club [hidden] {display:none!important;}
+.reference { margin:2rem 0 0; } .credit { display:flex; gap:1.4rem; flex-wrap:wrap; padding:1.4rem 0;border-top:2px solid var(--ink);font-size:.82rem; }
+.credit span {font-weight:bold;margin-right:auto;} .skip {position:absolute; left:-100vw;} .skip:focus {left:1rem;top:.2rem;background:white;}
+@media(max-width:720px){.club #banner,.practice { grid-template-columns:1fr; } .club h1 {font-size:clamp(2.7rem,12vw,4.4rem);} .club .features{display:grid;gap:1.2rem;} .guide,.lesson{padding:2rem 0;} .credit {gap:.6rem 1rem;} }
+@media(prefers-reduced-motion:reduce){.cursor{animation:none;}}
